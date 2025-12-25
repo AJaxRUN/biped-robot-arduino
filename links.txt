@@ -1,0 +1,1 @@
+https://learn.sparkfun.com/tutorials/adxl345-hookup-guide/all - ADXL 345 connections
